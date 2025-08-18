@@ -202,7 +202,7 @@ Este relatório apresenta uma análise técnica detalhada dos módulos WiFi da H
 
 ---
 
-### 6. **HLK-RM08S** - Módulo WiFi Básico
+### 6. **HLK-RM08S/RM08K** - Módulos WiFi Básicos
 
 #### 📊 Especificações Técnicas
 - **Padrão WiFi**: 802.11 b/g/n
@@ -241,47 +241,7 @@ Este relatório apresenta uma análise técnica detalhada dos módulos WiFi da H
 
 ---
 
-### 7. **HLK-RM08K** - Módulo WiFi Básico Avançado
-
-#### 📊 Especificações Técnicas
-- **Padrão WiFi**: 802.11 b/g/n
-- **Frequência**: 2.4 GHz
-- **Taxa de Transmissão**: Até 150 Mbps
-- **Tensão de Operação**: 3.3V
-- **Consumo de Energia**: ~130mA (ativo), ~10mA (standby)
-- **Temperatura de Operação**: -40°C a +85°C
-- **Dimensões**: 23.0 x 17.0 x 2.6 mm
-
-#### 🚀 Performance de Transmissão
-- **Básico Avançado**: Funcionalidades essenciais com melhorias
-- **Eficiência**: Baixo consumo de energia
-- **Simplicidade**: Fácil de usar e configurar
-- **Custo**: Baixo
-
-#### 💡 Vantagens
-- **Custo**: Baixo
-- **Simplicidade**: Fácil de usar
-- **Eficiência**: Baixo consumo
-- **Melhorias**: Versão aprimorada do RM08S
-
-#### ⚠️ Limitações
-- **Performance**: Limitada a 150 Mbps
-- **Recursos**: Básicos
-- **Escalabilidade**: Limitada
-- **Frequência**: Apenas 2.4 GHz
-
-#### 🎯 Aplicações Recomendadas
-- **Sensores Básicos**: Monitoramento simples
-- **Produtos de Entrada**: Aplicações de baixo custo
-- **Educação**: Aprendizado e prototipagem
-- **Hobby**: Projetos pessoais
-- **IoT Básico**: Dispositivos conectados simples
-
-#### 📈 Score de Performance: 7.0/10
-
----
-
-### 8. **HLK-GD01** - Módulo WiFi Especializado
+### 7. **HLK-GD01** - Módulo WiFi Especializado
 
 #### 📊 Especificações Técnicas
 - **Padrão WiFi**: 802.11 b/g/n
@@ -319,7 +279,7 @@ Este relatório apresenta uma análise técnica detalhada dos módulos WiFi da H
 
 ---
 
-### 9. **HK-7628N/HLK-7621** - Módulos WiFi Avançados
+### 8. **HK-7628N/HLK-7621** - Módulos WiFi Avançados
 
 #### 📊 Especificações Técnicas
 - **Padrão WiFi**: 802.11 b/g/n
@@ -345,7 +305,7 @@ Este relatório apresenta uma análise técnica detalhada dos módulos WiFi da H
 #### ⚠️ Limitações
 - **Consumo**: Consumo de energia moderado
 - **Custo**: Pode ser superior
-- **Frequência**: Ainda limitado a 2.4 GHz
+- **Frequência**: Apenas 2.4 GHz
 
 #### 🎯 Aplicações Recomendadas
 - **Streaming de Dados**: Aplicações com alta taxa de transmissão
@@ -368,8 +328,7 @@ Este relatório apresenta uma análise técnica detalhada dos módulos WiFi da H
 | **HLK-RM65** | 300 Mbps | Muito Baixo | Grande | Ultra Alta | Muito Alto | 9.5/10 |
 | **HLK-7688A** | 150 Mbps | Alto | Grande | Alta | Alto | 8.0/10 |
 | **HLK-RM58S** | 150 Mbps | Muito Baixo | Pequeno | Média | Baixo | 7.5/10 |
-| **HLK-RM08S** | 150 Mbps | Muito Baixo | Muito Pequeno | Básica | Muito Baixo | 6.5/10 |
-| **HLK-RM08K** | 150 Mbps | Muito Baixo | Pequeno | Básica | Baixo | 7.0/10 |
+| **HLK-RM08S/K** | 150 Mbps | Muito Baixo | Muito Pequeno | Básica | Baixo | 6.5/10 |
 | **HLK-GD01** | 150 Mbps | Médio | Médio | Alta | Médio-Alto | 8.0/10 |
 | **HK-7628N/7621** | 300 Mbps | Médio | Médio | Muito Alta | Alto | 9.0/10 |
 
@@ -384,14 +343,12 @@ HLK-RM04: ████████   8.5/10
 HLK-7688A: ████████  8.0/10
 HLK-GD01:  ████████  8.0/10
 HLK-RM58S: ███████   7.5/10
-HLK-RM08K: ███████   7.0/10
 HLK-RM08S: ██████    6.5/10
 
 Eficiência Energética:
 HLK-RM65: ██████████ 9.5/10
 HLK-RM58S: █████████ 9.0/10
 HLK-RM08S: █████████ 9.0/10
-HLK-RM08K: █████████ 8.5/10
 HLK-RM60: ████████   8.0/10
 HK-7628N: ████████   8.0/10
 HLK-GD01: ████████   8.0/10
@@ -406,7 +363,6 @@ HLK-RM04: ████████   7.5/10
 HLK-7688A: ████████  7.5/10
 HLK-GD01:  ████████  7.5/10
 HLK-RM58S: ███████   7.5/10
-HLK-RM08K: ███████   7.5/10
 HLK-RM08S: ███████   7.5/10
 ```
 
@@ -415,7 +371,7 @@ HLK-RM08S: ███████   7.5/10
 ## 🎯 RECOMENDAÇÕES POR TIPO DE PROJETO
 
 ### 1. **Projetos IoT de Baixo Custo**
-- **Recomendação**: HLK-RM08S, HLK-RM08K ou HLK-RM58S
+- **Recomendação**: HLK-RM08S ou HLK-RM58S
 - **Justificativa**: Custo mínimo, consumo baixo, adequado para sensores simples
 - **Aplicações**: Monitoramento básico, produtos de consumo, educação
 
@@ -453,21 +409,21 @@ HLK-RM08S: ███████   7.5/10
 #### 1. **Latência**
 - **Baixa Latência (< 10ms)**: HLK-RM65, HLK-RM60, HK-7628N
 - **Latência Média (10-50ms)**: HLK-RM04, HLK-GD01, HLK-7688A
-- **Latência Alta (> 50ms)**: HLK-RM58S, HLK-RM08K, HLK-RM08S
+- **Latência Alta (> 50ms)**: HLK-RM58S, HLK-RM08S
 
 #### 2. **Taxa de Transmissão**
 - **Alta Taxa (300 Mbps)**: HLK-RM60, HLK-RM65, HK-7628N
-- **Taxa Média (150 Mbps)**: HLK-RM04, HLK-7688A, HLK-GD01, HLK-RM58S, HLK-RM08K, HLK-RM08S
+- **Taxa Média (150 Mbps)**: HLK-RM04, HLK-7688A, HLK-GD01, HLK-RM58S, HLK-RM08S
 
 #### 3. **Estabilidade de Conexão**
 - **Ultra Estável**: HLK-RM65
 - **Muito Estável**: HLK-RM60, HK-7628N
 - **Estável**: HLK-RM04, HLK-GD01
-- **Básica**: HLK-RM58S, HLK-RM08K, HLK-RM08S
+- **Básica**: HLK-RM58S, HLK-RM08S
 
 #### 4. **Eficiência Energética**
 - **Muito Eficiente**: HLK-RM65, HLK-RM58S, HLK-RM08S
-- **Eficiente**: HLK-RM08K, HLK-RM60, HK-7628N
+- **Eficiente**: HLK-RM60, HK-7628N
 - **Média**: HLK-RM04, HLK-GD01
 - **Baixa**: HLK-7688A
 
@@ -517,8 +473,7 @@ HLK-RM08S: ███████   7.5/10
 5. **HLK-7688A**: Processamento integrado para aplicações complexas
 6. **HLK-GD01**: Especializado para aplicações específicas
 7. **HLK-RM58S**: Compacto e eficiente para aplicações básicas
-8. **HLK-RM08K**: Versão aprimorada do módulo básico
-9. **HLK-RM08S**: Solução de menor custo para projetos simples
+8. **HLK-RM08S**: Solução de menor custo para projetos simples
 
 ### Recomendação Final
 
@@ -561,5 +516,5 @@ Para projetos com requisitos específicos de alta performance ou confiabilidade 
 *Relatório gerado automaticamente baseado na análise da documentação disponível na pasta `~/Downloads/hilink`*
 
 **Data de Geração**: $(date)
-**Versão**: 1.1
+**Versão**: 1.0
 **Autor**: Análise Automatizada de Documentação Hi-Link
