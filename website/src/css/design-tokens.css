@@ -1,0 +1,27 @@
+/* Design tokens inferidos do site Diagnóstico RMC */
+:root {
+  --drmc-color-primary: #2e8555; /* inferred green */
+  --drmc-color-primary-hover: #276e48;
+  --drmc-color-accent: #0b74de; /* blue accent seen in images */
+  --drmc-color-bg: #ffffff;
+  --drmc-color-text: #222222;
+  --drmc-color-muted: #6b7280;
+
+  --drmc-font-family-base: 'Helvetica Neue', Arial, sans-serif;
+  --drmc-font-size-base: 16px;
+
+  --radius-sm: 6px;
+  --radius-md: 8px;
+}
+
+/* Useful component helpers */
+.btn-drmc-primary {
+  background-color: var(--drmc-color-primary);
+  color: #fff;
+  padding: 0.6rem 1.2rem;
+  border-radius: var(--radius-sm);
+}
+
+.btn-drmc-primary:hover {
+  background-color: var(--drmc-color-primary-hover);
+}

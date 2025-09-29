@@ -1,0 +1,27 @@
+{
+  "unversionedId": "modulos/mod-hlk-7688a",
+  "id": "modulos/mod-hlk-7688a",
+  "title": "HLK-7688A",
+  "description": "Score: 8.0/10",
+  "source": "@site/docs/modulos/mod-hlk-7688a.md",
+  "sourceDirName": "modulos",
+  "slug": "/modulos/mod-hlk-7688a",
+  "permalink": "/hilink/docs/modulos/mod-hlk-7688a",
+  "draft": false,
+  "editUrl": "https://github.com/alexabreup/hilink/edit/main/docs/modulos/mod-hlk-7688a.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "id": "mod-hlk-7688a",
+    "title": "HLK-7688A"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Relatório",
+    "permalink": "/hilink/docs/relatorio"
+  },
+  "next": {
+    "title": "HLK-RM04",
+    "permalink": "/hilink/docs/modulos/mod-hlk-rm04"
+  }
+}

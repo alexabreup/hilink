@@ -1,0 +1,27 @@
+{
+  "unversionedId": "modulos/mod-hlk-rm65",
+  "id": "modulos/mod-hlk-rm65",
+  "title": "HLK-RM65",
+  "description": "Score: 9.5/10",
+  "source": "@site/docs/modulos/mod-hlk-rm65.md",
+  "sourceDirName": "modulos",
+  "slug": "/modulos/mod-hlk-rm65",
+  "permalink": "/hilink/docs/modulos/mod-hlk-rm65",
+  "draft": false,
+  "editUrl": "https://github.com/alexabreup/hilink/edit/main/docs/modulos/mod-hlk-rm65.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "id": "mod-hlk-rm65",
+    "title": "HLK-RM65"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "HLK-RM60",
+    "permalink": "/hilink/docs/modulos/mod-hlk-rm60"
+  },
+  "next": {
+    "title": "HLK-RM08K",
+    "permalink": "/hilink/docs/modulos/mod-hlk-rm08k"
+  }
+}

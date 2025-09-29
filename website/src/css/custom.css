@@ -1,0 +1,41 @@
+:root{}
+@import './design-tokens.css';
+
+/* Color palette inspired by the reference site */
+:root {
+	--ifm-color-primary: #0b3b66; /* deep navy-blue */
+	--ifm-color-secondary: #f28c28; /* warm orange accent */
+	--ifm-color-emphasis: #0b74de;
+	--ifm-color-background: #ffffff;
+}
+
+/* Typography and base */
+body {
+	font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+	color: #222;
+	background-color: var(--ifm-color-background);
+}
+
+/* Navbar customizations */
+.navbar--light {
+	background-color: var(--ifm-color-primary);
+}
+.navbar__title, .navbar__items a {
+	color: #fff !important;
+}
+
+/* Accent buttons */
+.hero .button, .ifm-btn--primary {
+	background-color: var(--ifm-color-secondary);
+	border-color: var(--ifm-color-secondary);
+}
+
+/* Footer tweaks */
+.footer {
+	background-color: #052433;
+}
+
+/* Docs headings */
+.markdown h1, .markdown h2 {
+	color: var(--ifm-color-primary);
+}

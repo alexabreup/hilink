@@ -1,0 +1,23 @@
+{
+  "unversionedId": "intro",
+  "id": "intro",
+  "title": "Introdução",
+  "description": "Repositório no GitHub",
+  "source": "@site/docs/intro.md",
+  "sourceDirName": ".",
+  "slug": "/intro",
+  "permalink": "/hilink/docs/intro",
+  "draft": false,
+  "editUrl": "https://github.com/alexabreup/hilink/edit/main/docs/intro.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "id": "intro",
+    "title": "Introdução"
+  },
+  "sidebar": "tutorialSidebar",
+  "next": {
+    "title": "Índice",
+    "permalink": "/hilink/docs/indice"
+  }
+}

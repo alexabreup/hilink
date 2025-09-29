@@ -1,0 +1,76 @@
+{
+  "docusaurus-plugin-content-docs": {
+    "default": {
+      "path": "/hilink/docs",
+      "versions": [
+        {
+          "name": "current",
+          "label": "Next",
+          "isLast": true,
+          "path": "/hilink/docs",
+          "mainDocId": "intro",
+          "docs": [
+            {
+              "id": "indice",
+              "path": "/hilink/docs/indice",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "intro",
+              "path": "/hilink/docs/intro",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "modulos/hlk-rm65-legacy",
+              "path": "/hilink/docs/modulos/hlk-rm65-legacy"
+            },
+            {
+              "id": "modulos/mod-hlk-7688a",
+              "path": "/hilink/docs/modulos/mod-hlk-7688a",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "modulos/mod-hlk-rm04",
+              "path": "/hilink/docs/modulos/mod-hlk-rm04",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "modulos/mod-hlk-rm08k",
+              "path": "/hilink/docs/modulos/mod-hlk-rm08k",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "modulos/mod-hlk-rm60",
+              "path": "/hilink/docs/modulos/mod-hlk-rm60",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "modulos/mod-hlk-rm65",
+              "path": "/hilink/docs/modulos/mod-hlk-rm65",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "prd-styles",
+              "path": "/hilink/docs/prd-styles"
+            },
+            {
+              "id": "relatorio",
+              "path": "/hilink/docs/relatorio",
+              "sidebar": "tutorialSidebar"
+            }
+          ],
+          "draftIds": [],
+          "sidebars": {
+            "tutorialSidebar": {
+              "link": {
+                "path": "/hilink/docs/intro",
+                "label": "intro"
+              }
+            }
+          }
+        }
+      ],
+      "breadcrumbs": true
+    }
+  }
+}

@@ -1,0 +1,15 @@
+export default {
+  '0e384e19': [() => import(/* webpackChunkName: '0e384e19' */ '@site/docs/intro.md'), '@site/docs/intro.md', require.resolveWeak('@site/docs/intro.md')],
+  '17896441': [() => import(/* webpackChunkName: '17896441' */ '@theme/DocItem'), '@theme/DocItem', require.resolveWeak('@theme/DocItem')],
+  '1be78505': [() => import(/* webpackChunkName: '1be78505' */ '@theme/DocPage'), '@theme/DocPage', require.resolveWeak('@theme/DocPage')],
+  '203b5d14': [() => import(/* webpackChunkName: '203b5d14' */ '@site/docs/prd-styles.md'), '@site/docs/prd-styles.md', require.resolveWeak('@site/docs/prd-styles.md')],
+  '21895698': [() => import(/* webpackChunkName: '21895698' */ '@site/docs/modulos/hlk-rm65.md'), '@site/docs/modulos/hlk-rm65.md', require.resolveWeak('@site/docs/modulos/hlk-rm65.md')],
+  '257f6e01': [() => import(/* webpackChunkName: '257f6e01' */ '@site/docs/modulos/mod-hlk-rm60.md'), '@site/docs/modulos/mod-hlk-rm60.md', require.resolveWeak('@site/docs/modulos/mod-hlk-rm60.md')],
+  '33c95c61': [() => import(/* webpackChunkName: '33c95c61' */ '@site/docs/modulos/mod-hlk-7688a.md'), '@site/docs/modulos/mod-hlk-7688a.md', require.resolveWeak('@site/docs/modulos/mod-hlk-7688a.md')],
+  '580c45a8': [() => import(/* webpackChunkName: '580c45a8' */ '@site/docs/indice.md'), '@site/docs/indice.md', require.resolveWeak('@site/docs/indice.md')],
+  '615baee1': [() => import(/* webpackChunkName: '615baee1' */ '@site/docs/modulos/mod-hlk-rm04.md'), '@site/docs/modulos/mod-hlk-rm04.md', require.resolveWeak('@site/docs/modulos/mod-hlk-rm04.md')],
+  '935f2afb': [() => import(/* webpackChunkName: '935f2afb' */ '~docs/default/version-current-metadata-prop-751.json'), '~docs/default/version-current-metadata-prop-751.json', require.resolveWeak('~docs/default/version-current-metadata-prop-751.json')],
+  'b16a51e6': [() => import(/* webpackChunkName: 'b16a51e6' */ '@site/docs/relatorio.md'), '@site/docs/relatorio.md', require.resolveWeak('@site/docs/relatorio.md')],
+  'b892540c': [() => import(/* webpackChunkName: 'b892540c' */ '@site/docs/modulos/mod-hlk-rm65.md'), '@site/docs/modulos/mod-hlk-rm65.md', require.resolveWeak('@site/docs/modulos/mod-hlk-rm65.md')],
+  'cd0d59a2': [() => import(/* webpackChunkName: 'cd0d59a2' */ 'C:\\Users\\alexandre.abreu\\Documents\\projetos\\repositorios\\docs-elevadores\\hilink\\website\\.docusaurus\\docusaurus-plugin-content-docs\\default\\plugin-route-context-module-100.json'), 'C:\\Users\\alexandre.abreu\\Documents\\projetos\\repositorios\\docs-elevadores\\hilink\\website\\.docusaurus\\docusaurus-plugin-content-docs\\default\\plugin-route-context-module-100.json', require.resolveWeak('C:\\Users\\alexandre.abreu\\Documents\\projetos\\repositorios\\docs-elevadores\\hilink\\website\\.docusaurus\\docusaurus-plugin-content-docs\\default\\plugin-route-context-module-100.json')],
+  'f91f2b30': [() => import(/* webpackChunkName: 'f91f2b30' */ '@site/docs/modulos/mod-hlk-rm08k.md'), '@site/docs/modulos/mod-hlk-rm08k.md', require.resolveWeak('@site/docs/modulos/mod-hlk-rm08k.md')],};

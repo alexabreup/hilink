@@ -1,0 +1,18 @@
+{
+  "unversionedId": "prd-styles",
+  "id": "prd-styles",
+  "title": "PRD — Guidelines de Estilo de Desenvolvimento",
+  "description": "Objetivo",
+  "source": "@site/docs/prd-styles.md",
+  "sourceDirName": ".",
+  "slug": "/prd-styles",
+  "permalink": "/hilink/docs/prd-styles",
+  "draft": false,
+  "editUrl": "https://github.com/alexabreup/hilink/edit/main/docs/prd-styles.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "id": "prd-styles",
+    "title": "PRD — Guidelines de Estilo de Desenvolvimento"
+  }
+}

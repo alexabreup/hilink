@@ -210,3 +210,25 @@ Este projeto está sob a licença MIT. Veja o arquivo [LICENSE](LICENSE) para ma
 **Última atualização:** $(date)
 **Versão:** 1.1
 **Autor:** [alexabreup](https://github.com/alexabreup)
+
+## 📚 Documentação (Docusaurus)
+
+Uma versão de documentação do repositório foi adicionada usando Docusaurus v2 na pasta `website/`.
+
+Para executar localmente:
+
+```powershell
+cd website
+npm install
+npm start
+```
+
+Para construir para produção e servir localmente:
+
+```powershell
+cd website
+npm run build
+npm run serve
+```
+
+Há um workflow do GitHub Actions em `.github/workflows/deploy-docs.yml` que publica o diretório `website/build` para a branch `gh-pages` usando `peaceiris/actions-gh-pages`.

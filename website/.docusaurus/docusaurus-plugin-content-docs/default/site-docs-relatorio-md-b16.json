@@ -1,0 +1,27 @@
+{
+  "unversionedId": "relatorio",
+  "id": "relatorio",
+  "title": "Relatório",
+  "description": "Este documento resume a análise dos módulos WiFi Hi-Link presentes no repositório original.",
+  "source": "@site/docs/relatorio.md",
+  "sourceDirName": ".",
+  "slug": "/relatorio",
+  "permalink": "/hilink/docs/relatorio",
+  "draft": false,
+  "editUrl": "https://github.com/alexabreup/hilink/edit/main/docs/relatorio.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "id": "relatorio",
+    "title": "Relatório"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Índice",
+    "permalink": "/hilink/docs/indice"
+  },
+  "next": {
+    "title": "HLK-7688A",
+    "permalink": "/hilink/docs/modulos/mod-hlk-7688a"
+  }
+}

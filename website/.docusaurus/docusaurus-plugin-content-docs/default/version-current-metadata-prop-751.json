@@ -1,0 +1,130 @@
+{
+  "pluginId": "default",
+  "version": "current",
+  "label": "Next",
+  "banner": null,
+  "badge": false,
+  "noIndex": false,
+  "className": "docs-version-current",
+  "isLast": true,
+  "docsSidebars": {
+    "tutorialSidebar": [
+      {
+        "type": "link",
+        "label": "Introdução",
+        "href": "/hilink/docs/intro",
+        "docId": "intro"
+      },
+      {
+        "type": "link",
+        "label": "Índice",
+        "href": "/hilink/docs/indice",
+        "docId": "indice"
+      },
+      {
+        "type": "link",
+        "label": "Relatório",
+        "href": "/hilink/docs/relatorio",
+        "docId": "relatorio"
+      },
+      {
+        "type": "category",
+        "label": "Módulos WiFi",
+        "items": [
+          {
+            "type": "link",
+            "label": "HLK-7688A",
+            "href": "/hilink/docs/modulos/mod-hlk-7688a",
+            "docId": "modulos/mod-hlk-7688a"
+          },
+          {
+            "type": "link",
+            "label": "HLK-RM04",
+            "href": "/hilink/docs/modulos/mod-hlk-rm04",
+            "docId": "modulos/mod-hlk-rm04"
+          },
+          {
+            "type": "link",
+            "label": "HLK-RM60",
+            "href": "/hilink/docs/modulos/mod-hlk-rm60",
+            "docId": "modulos/mod-hlk-rm60"
+          },
+          {
+            "type": "link",
+            "label": "HLK-RM65",
+            "href": "/hilink/docs/modulos/mod-hlk-rm65",
+            "docId": "modulos/mod-hlk-rm65"
+          },
+          {
+            "type": "link",
+            "label": "HLK-RM08K",
+            "href": "/hilink/docs/modulos/mod-hlk-rm08k",
+            "docId": "modulos/mod-hlk-rm08k"
+          }
+        ],
+        "collapsed": true,
+        "collapsible": true
+      }
+    ]
+  },
+  "docs": {
+    "indice": {
+      "id": "indice",
+      "title": "Índice",
+      "description": "Navegue pelo conteúdo do repositório Hi-Link:",
+      "sidebar": "tutorialSidebar"
+    },
+    "intro": {
+      "id": "intro",
+      "title": "Introdução",
+      "description": "Repositório no GitHub",
+      "sidebar": "tutorialSidebar"
+    },
+    "modulos/hlk-rm65-legacy": {
+      "id": "modulos/hlk-rm65-legacy",
+      "title": "HLK-RM65 (legacy)",
+      "description": "Score: 9.5/10"
+    },
+    "modulos/mod-hlk-7688a": {
+      "id": "modulos/mod-hlk-7688a",
+      "title": "HLK-7688A",
+      "description": "Score: 8.0/10",
+      "sidebar": "tutorialSidebar"
+    },
+    "modulos/mod-hlk-rm04": {
+      "id": "modulos/mod-hlk-rm04",
+      "title": "HLK-RM04",
+      "description": "Score: 8.5/10",
+      "sidebar": "tutorialSidebar"
+    },
+    "modulos/mod-hlk-rm08k": {
+      "id": "modulos/mod-hlk-rm08k",
+      "title": "HLK-RM08K",
+      "description": "Score: 7.0/10",
+      "sidebar": "tutorialSidebar"
+    },
+    "modulos/mod-hlk-rm60": {
+      "id": "modulos/mod-hlk-rm60",
+      "title": "HLK-RM60",
+      "description": "Score: 9.0/10",
+      "sidebar": "tutorialSidebar"
+    },
+    "modulos/mod-hlk-rm65": {
+      "id": "modulos/mod-hlk-rm65",
+      "title": "HLK-RM65",
+      "description": "Score: 9.5/10",
+      "sidebar": "tutorialSidebar"
+    },
+    "prd-styles": {
+      "id": "prd-styles",
+      "title": "PRD — Guidelines de Estilo de Desenvolvimento",
+      "description": "Objetivo"
+    },
+    "relatorio": {
+      "id": "relatorio",
+      "title": "Relatório",
+      "description": "Este documento resume a análise dos módulos WiFi Hi-Link presentes no repositório original.",
+      "sidebar": "tutorialSidebar"
+    }
+  }
+}

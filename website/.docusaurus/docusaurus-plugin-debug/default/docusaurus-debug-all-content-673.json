@@ -1,0 +1,324 @@
+{
+  "docusaurus-plugin-content-docs": {
+    "default": {
+      "loadedVersions": [
+        {
+          "versionName": "current",
+          "label": "Next",
+          "banner": null,
+          "badge": false,
+          "noIndex": false,
+          "className": "docs-version-current",
+          "path": "/hilink/docs",
+          "tagsPath": "/hilink/docs/tags",
+          "editUrl": "https://github.com/alexabreup/hilink/edit/main/docs",
+          "editUrlLocalized": "https://github.com/alexabreup/hilink/edit/main/i18n/en/docusaurus-plugin-content-docs/current",
+          "isLast": true,
+          "routePriority": -1,
+          "sidebarFilePath": "C:\\Users\\alexandre.abreu\\Documents\\projetos\\repositorios\\docs-elevadores\\hilink\\website\\sidebars.js",
+          "contentPath": "C:\\Users\\alexandre.abreu\\Documents\\projetos\\repositorios\\docs-elevadores\\hilink\\website\\docs",
+          "contentPathLocalized": "C:\\Users\\alexandre.abreu\\Documents\\projetos\\repositorios\\docs-elevadores\\hilink\\website\\i18n\\en\\docusaurus-plugin-content-docs\\current",
+          "docs": [
+            {
+              "unversionedId": "indice",
+              "id": "indice",
+              "title": "Índice",
+              "description": "Navegue pelo conteúdo do repositório Hi-Link:",
+              "source": "@site/docs/indice.md",
+              "sourceDirName": ".",
+              "slug": "/indice",
+              "permalink": "/hilink/docs/indice",
+              "draft": false,
+              "editUrl": "https://github.com/alexabreup/hilink/edit/main/docs/indice.md",
+              "tags": [],
+              "version": "current",
+              "frontMatter": {
+                "id": "indice",
+                "title": "Índice"
+              },
+              "sidebar": "tutorialSidebar",
+              "previous": {
+                "title": "Introdução",
+                "permalink": "/hilink/docs/intro"
+              },
+              "next": {
+                "title": "Relatório",
+                "permalink": "/hilink/docs/relatorio"
+              }
+            },
+            {
+              "unversionedId": "intro",
+              "id": "intro",
+              "title": "Introdução",
+              "description": "Hi-Link — Análise de Módulos WiFi",
+              "source": "@site/docs/intro.md",
+              "sourceDirName": ".",
+              "slug": "/intro",
+              "permalink": "/hilink/docs/intro",
+              "draft": false,
+              "editUrl": "https://github.com/alexabreup/hilink/edit/main/docs/intro.md",
+              "tags": [],
+              "version": "current",
+              "frontMatter": {
+                "id": "intro",
+                "title": "Introdução"
+              },
+              "sidebar": "tutorialSidebar",
+              "next": {
+                "title": "Índice",
+                "permalink": "/hilink/docs/indice"
+              }
+            },
+            {
+              "unversionedId": "modulos/mod-hlk-7688a",
+              "id": "modulos/mod-hlk-7688a",
+              "title": "HLK-7688A",
+              "description": "Score: 8.0/10",
+              "source": "@site/docs/modulos/mod-hlk-7688a.md",
+              "sourceDirName": "modulos",
+              "slug": "/modulos/mod-hlk-7688a",
+              "permalink": "/hilink/docs/modulos/mod-hlk-7688a",
+              "draft": false,
+              "editUrl": "https://github.com/alexabreup/hilink/edit/main/docs/modulos/mod-hlk-7688a.md",
+              "tags": [],
+              "version": "current",
+              "frontMatter": {
+                "id": "mod-hlk-7688a",
+                "title": "HLK-7688A"
+              },
+              "sidebar": "tutorialSidebar",
+              "previous": {
+                "title": "Relatório",
+                "permalink": "/hilink/docs/relatorio"
+              },
+              "next": {
+                "title": "HLK-RM04",
+                "permalink": "/hilink/docs/modulos/mod-hlk-rm04"
+              }
+            },
+            {
+              "unversionedId": "modulos/mod-hlk-rm04",
+              "id": "modulos/mod-hlk-rm04",
+              "title": "HLK-RM04",
+              "description": "Score: 8.5/10",
+              "source": "@site/docs/modulos/mod-hlk-rm04.md",
+              "sourceDirName": "modulos",
+              "slug": "/modulos/mod-hlk-rm04",
+              "permalink": "/hilink/docs/modulos/mod-hlk-rm04",
+              "draft": false,
+              "editUrl": "https://github.com/alexabreup/hilink/edit/main/docs/modulos/mod-hlk-rm04.md",
+              "tags": [],
+              "version": "current",
+              "frontMatter": {
+                "id": "mod-hlk-rm04",
+                "title": "HLK-RM04"
+              },
+              "sidebar": "tutorialSidebar",
+              "previous": {
+                "title": "HLK-7688A",
+                "permalink": "/hilink/docs/modulos/mod-hlk-7688a"
+              },
+              "next": {
+                "title": "HLK-RM60",
+                "permalink": "/hilink/docs/modulos/mod-hlk-rm60"
+              }
+            },
+            {
+              "unversionedId": "modulos/mod-hlk-rm08k",
+              "id": "modulos/mod-hlk-rm08k",
+              "title": "HLK-RM08K",
+              "description": "Score: 7.0/10",
+              "source": "@site/docs/modulos/mod-hlk-rm08k.md",
+              "sourceDirName": "modulos",
+              "slug": "/modulos/mod-hlk-rm08k",
+              "permalink": "/hilink/docs/modulos/mod-hlk-rm08k",
+              "draft": false,
+              "editUrl": "https://github.com/alexabreup/hilink/edit/main/docs/modulos/mod-hlk-rm08k.md",
+              "tags": [],
+              "version": "current",
+              "frontMatter": {
+                "id": "mod-hlk-rm08k",
+                "title": "HLK-RM08K"
+              },
+              "sidebar": "tutorialSidebar",
+              "previous": {
+                "title": "HLK-RM65",
+                "permalink": "/hilink/docs/modulos/mod-hlk-rm65"
+              }
+            },
+            {
+              "unversionedId": "modulos/mod-hlk-rm60",
+              "id": "modulos/mod-hlk-rm60",
+              "title": "HLK-RM60",
+              "description": "Score: 9.0/10",
+              "source": "@site/docs/modulos/mod-hlk-rm60.md",
+              "sourceDirName": "modulos",
+              "slug": "/modulos/mod-hlk-rm60",
+              "permalink": "/hilink/docs/modulos/mod-hlk-rm60",
+              "draft": false,
+              "editUrl": "https://github.com/alexabreup/hilink/edit/main/docs/modulos/mod-hlk-rm60.md",
+              "tags": [],
+              "version": "current",
+              "frontMatter": {
+                "id": "mod-hlk-rm60",
+                "title": "HLK-RM60"
+              },
+              "sidebar": "tutorialSidebar",
+              "previous": {
+                "title": "HLK-RM04",
+                "permalink": "/hilink/docs/modulos/mod-hlk-rm04"
+              },
+              "next": {
+                "title": "HLK-RM65",
+                "permalink": "/hilink/docs/modulos/mod-hlk-rm65"
+              }
+            },
+            {
+              "unversionedId": "modulos/mod-hlk-rm65",
+              "id": "modulos/mod-hlk-rm65",
+              "title": "HLK-RM65",
+              "description": "Score: 9.5/10",
+              "source": "@site/docs/modulos/hlk-rm65.md",
+              "sourceDirName": "modulos",
+              "slug": "/modulos/mod-hlk-rm65",
+              "permalink": "/hilink/docs/modulos/mod-hlk-rm65",
+              "draft": false,
+              "editUrl": "https://github.com/alexabreup/hilink/edit/main/docs/modulos/hlk-rm65.md",
+              "tags": [],
+              "version": "current",
+              "frontMatter": {
+                "id": "mod-hlk-rm65",
+                "title": "HLK-RM65"
+              },
+              "sidebar": "tutorialSidebar",
+              "previous": {
+                "title": "HLK-RM60",
+                "permalink": "/hilink/docs/modulos/mod-hlk-rm60"
+              },
+              "next": {
+                "title": "HLK-RM08K",
+                "permalink": "/hilink/docs/modulos/mod-hlk-rm08k"
+              }
+            },
+            {
+              "unversionedId": "modulos/mod-hlk-rm65",
+              "id": "modulos/mod-hlk-rm65",
+              "title": "HLK-RM65",
+              "description": "Score: 9.5/10",
+              "source": "@site/docs/modulos/mod-hlk-rm65.md",
+              "sourceDirName": "modulos",
+              "slug": "/modulos/mod-hlk-rm65",
+              "permalink": "/hilink/docs/modulos/mod-hlk-rm65",
+              "draft": false,
+              "editUrl": "https://github.com/alexabreup/hilink/edit/main/docs/modulos/mod-hlk-rm65.md",
+              "tags": [],
+              "version": "current",
+              "frontMatter": {
+                "id": "mod-hlk-rm65",
+                "title": "HLK-RM65"
+              },
+              "sidebar": "tutorialSidebar",
+              "previous": {
+                "title": "HLK-RM60",
+                "permalink": "/hilink/docs/modulos/mod-hlk-rm60"
+              },
+              "next": {
+                "title": "HLK-RM08K",
+                "permalink": "/hilink/docs/modulos/mod-hlk-rm08k"
+              }
+            },
+            {
+              "unversionedId": "relatorio",
+              "id": "relatorio",
+              "title": "Relatório",
+              "description": "Este documento resume a análise dos módulos WiFi Hi-Link presentes no repositório original.",
+              "source": "@site/docs/relatorio.md",
+              "sourceDirName": ".",
+              "slug": "/relatorio",
+              "permalink": "/hilink/docs/relatorio",
+              "draft": false,
+              "editUrl": "https://github.com/alexabreup/hilink/edit/main/docs/relatorio.md",
+              "tags": [],
+              "version": "current",
+              "frontMatter": {
+                "id": "relatorio",
+                "title": "Relatório"
+              },
+              "sidebar": "tutorialSidebar",
+              "previous": {
+                "title": "Índice",
+                "permalink": "/hilink/docs/indice"
+              },
+              "next": {
+                "title": "HLK-7688A",
+                "permalink": "/hilink/docs/modulos/mod-hlk-7688a"
+              }
+            }
+          ],
+          "drafts": [],
+          "sidebars": {
+            "tutorialSidebar": [
+              {
+                "type": "doc",
+                "id": "intro"
+              },
+              {
+                "type": "doc",
+                "id": "indice"
+              },
+              {
+                "type": "doc",
+                "id": "relatorio"
+              },
+              {
+                "type": "category",
+                "label": "Módulos WiFi",
+                "items": [
+                  {
+                    "type": "doc",
+                    "id": "modulos/mod-hlk-7688a"
+                  },
+                  {
+                    "type": "doc",
+                    "id": "modulos/mod-hlk-rm04"
+                  },
+                  {
+                    "type": "doc",
+                    "id": "modulos/mod-hlk-rm60"
+                  },
+                  {
+                    "type": "doc",
+                    "id": "modulos/mod-hlk-rm65"
+                  },
+                  {
+                    "type": "doc",
+                    "id": "modulos/mod-hlk-rm08k"
+                  }
+                ],
+                "collapsed": true,
+                "collapsible": true
+              }
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "docusaurus-plugin-content-blog": {
+    "default": {
+      "blogSidebarTitle": "Recent posts",
+      "blogPosts": [],
+      "blogListPaginated": [],
+      "blogTags": {},
+      "blogTagsListPath": "/hilink/blog/tags",
+      "blogTagsPaginated": []
+    }
+  },
+  "docusaurus-plugin-content-pages": {
+    "default": null
+  },
+  "docusaurus-plugin-debug": {},
+  "docusaurus-theme-classic": {},
+  "docusaurus-bootstrap-plugin": {},
+  "docusaurus-mdx-fallback-plugin": {}
+}

@@ -1,0 +1,27 @@
+{
+  "unversionedId": "modulos/mod-hlk-rm60",
+  "id": "modulos/mod-hlk-rm60",
+  "title": "HLK-RM60",
+  "description": "Score: 9.0/10",
+  "source": "@site/docs/modulos/mod-hlk-rm60.md",
+  "sourceDirName": "modulos",
+  "slug": "/modulos/mod-hlk-rm60",
+  "permalink": "/hilink/docs/modulos/mod-hlk-rm60",
+  "draft": false,
+  "editUrl": "https://github.com/alexabreup/hilink/edit/main/docs/modulos/mod-hlk-rm60.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "id": "mod-hlk-rm60",
+    "title": "HLK-RM60"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "HLK-RM04",
+    "permalink": "/hilink/docs/modulos/mod-hlk-rm04"
+  },
+  "next": {
+    "title": "HLK-RM65",
+    "permalink": "/hilink/docs/modulos/mod-hlk-rm65"
+  }
+}

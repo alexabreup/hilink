@@ -1,0 +1,27 @@
+{
+  "unversionedId": "indice",
+  "id": "indice",
+  "title": "Índice",
+  "description": "Navegue pelo conteúdo do repositório Hi-Link:",
+  "source": "@site/docs/indice.md",
+  "sourceDirName": ".",
+  "slug": "/indice",
+  "permalink": "/hilink/docs/indice",
+  "draft": false,
+  "editUrl": "https://github.com/alexabreup/hilink/edit/main/docs/indice.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "id": "indice",
+    "title": "Índice"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Introdução",
+    "permalink": "/hilink/docs/intro"
+  },
+  "next": {
+    "title": "Relatório",
+    "permalink": "/hilink/docs/relatorio"
+  }
+}

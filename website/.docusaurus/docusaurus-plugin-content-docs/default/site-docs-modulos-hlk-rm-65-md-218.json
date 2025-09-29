@@ -1,0 +1,18 @@
+{
+  "unversionedId": "modulos/hlk-rm65-legacy",
+  "id": "modulos/hlk-rm65-legacy",
+  "title": "HLK-RM65 (legacy)",
+  "description": "Score: 9.5/10",
+  "source": "@site/docs/modulos/hlk-rm65.md",
+  "sourceDirName": "modulos",
+  "slug": "/modulos/hlk-rm65-legacy",
+  "permalink": "/hilink/docs/modulos/hlk-rm65-legacy",
+  "draft": false,
+  "editUrl": "https://github.com/alexabreup/hilink/edit/main/docs/modulos/hlk-rm65.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "id": "hlk-rm65-legacy",
+    "title": "HLK-RM65 (legacy)"
+  }
+}
