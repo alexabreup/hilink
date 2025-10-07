@@ -7,6 +7,7 @@ Este documento apresenta configurações avançadas e otimizações para Access 
 ## Arquitetura Avançada
 
 ### Topologia de Rede Recomendada
+
 ```
 Internet → Router Principal → Switch → OpenWrt AP (Módulo Hi-Link)
                                    ├── VLAN 10 (Corporativo)
@@ -15,9 +16,10 @@ Internet → Router Principal → Switch → OpenWrt AP (Módulo Hi-Link)
 ```
 
 ### Planejamento de Canais WiFi
+
 ```
 Canal 1  (2412 MHz) - Sem sobreposição
-Canal 6  (2437 MHz) - Sem sobreposição  
+Canal 6  (2437 MHz) - Sem sobreposição
 Canal 11 (2462 MHz) - Sem sobreposição
 Canal 36 (5180 MHz) - 5GHz banda baixa
 Canal 149 (5745 MHz) - 5GHz banda alta
@@ -26,6 +28,7 @@ Canal 149 (5745 MHz) - 5GHz banda alta
 ## Configuração Multi-SSID
 
 ### Estrutura de Múltiplas Redes
+
 ```bash
 # /etc/config/wireless - Configuração avançada
 
@@ -80,6 +83,7 @@ config wifi-iface 'iot'
 ```
 
 ### Configuração de VLANs
+
 ```bash
 # /etc/config/network - VLANs avançadas
 
@@ -134,6 +138,7 @@ config switch_vlan
 ## Otimizações para Módulos Hi-Link
 
 ### HLK-RM65 - Configuração Máxima Performance
+
 ```bash
 # Configurações específicas para HLK-RM65
 config wifi-device 'radio0'
@@ -143,14 +148,14 @@ config wifi-device 'radio0'
     option htmode 'HT40'
     option txpower '20'
     option country 'BR'
-    
+
     # Otimizações avançadas
     option beacon_int '100'
     option dtim_period '1'
     option max_listen_int '65535'
     option rts_threshold '2347'
     option frag_threshold '2346'
-    
+
     # Performance tuning
     option short_gi_20 '1'
     option short_gi_40 '1'
@@ -158,6 +163,7 @@ config wifi-device 'radio0'
 ```
 
 ### HLK-RM60 - Balanceamento Performance/Consumo
+
 ```bash
 config wifi-device 'radio0'
     option type 'mac80211'
@@ -165,7 +171,7 @@ config wifi-device 'radio0'
     option hwmode '11n'
     option htmode 'HT40'
     option txpower '18'
-    
+
     # Configurações balanceadas
     option beacon_int '102'
     option dtim_period '2'
@@ -174,6 +180,7 @@ config wifi-device 'radio0'
 ```
 
 ### HK-7628N - Alta Densidade de Clientes
+
 ```bash
 config wifi-device 'radio0'
     option type 'mac80211'
@@ -181,7 +188,7 @@ config wifi-device 'radio0'
     option hwmode '11n'
     option htmode 'HT40'
     option txpower '20'
-    
+
     # Otimizações para muitos clientes
     option beacon_int '100'
     option dtim_period '3'
@@ -192,6 +199,7 @@ config wifi-device 'radio0'
 ## Configuração de QoS Avançado
 
 ### Traffic Shaping por SSID
+
 ```bash
 # /etc/config/qos
 
@@ -231,6 +239,7 @@ config classify
 ```
 
 ### Bandwidth Limiting por Cliente
+
 ```bash
 # Script para limitação individual
 #!/bin/sh
@@ -252,6 +261,7 @@ tc filter add dev br-corporate protocol ip parent 1:0 prio 1 u32 \
 ## Segurança Avançada
 
 ### Configuração de Firewall Detalhada
+
 ```bash
 # /etc/config/firewall - Configuração avançada
 
@@ -301,6 +311,7 @@ config rule
 ```
 
 ### MAC Address Filtering
+
 ```bash
 # /etc/config/wireless - Filtro MAC
 
@@ -318,6 +329,7 @@ config wifi-iface 'corporate'
 ```
 
 ### Configuração RADIUS (Enterprise)
+
 ```bash
 # Configuração WPA2-Enterprise
 config wifi-iface 'enterprise'
@@ -341,6 +353,7 @@ config wifi-iface 'enterprise'
 ## Monitoramento e Logging Avançado
 
 ### Configuração de Logs Detalhados
+
 ```bash
 # /etc/config/system - Logging avançado
 
@@ -363,6 +376,7 @@ config system
 ```
 
 ### Scripts de Monitoramento
+
 ```bash
 #!/bin/sh
 # /usr/bin/wifi-monitor.sh
@@ -370,26 +384,27 @@ config system
 # Monitoramento de clientes WiFi
 while true; do
     echo "$(date): WiFi Status Report" >> /tmp/wifi-monitor.log
-    
+
     # Clientes conectados por SSID
     for iface in corporate guest iot; do
         clients=$(iw dev wlan0-$iface station dump | grep Station | wc -l)
         echo "SSID $iface: $clients clients" >> /tmp/wifi-monitor.log
     done
-    
+
     # Qualidade do sinal
     iwconfig wlan0 | grep "Signal level" >> /tmp/wifi-monitor.log
-    
+
     # Uso de CPU e memória
     echo "CPU: $(cat /proc/loadavg)" >> /tmp/wifi-monitor.log
     echo "Memory: $(free | grep Mem)" >> /tmp/wifi-monitor.log
     echo "---" >> /tmp/wifi-monitor.log
-    
+
     sleep 300  # 5 minutos
 done
 ```
 
 ### SNMP para Monitoramento Externo
+
 ```bash
 # Instalação e configuração SNMP
 opkg update
@@ -398,7 +413,7 @@ opkg install snmpd
 # /etc/config/snmpd
 config agent
     option agentaddress 'UDP:161'
-    
+
 config com2sec 'ro'
     option secname 'ro'
     option source 'default'
@@ -419,6 +434,7 @@ config access
 ## Otimização de Performance
 
 ### Tuning do Kernel
+
 ```bash
 # /etc/sysctl.conf - Otimizações de rede
 
@@ -439,6 +455,7 @@ net.core.netdev_budget = 600
 ```
 
 ### Configuração de Antenas (para módulos compatíveis)
+
 ```bash
 # Configuração de diversidade de antenas
 config wifi-device 'radio0'
@@ -446,7 +463,7 @@ config wifi-device 'radio0'
     option channel '6'
     option hwmode '11n'
     option htmode 'HT40'
-    
+
     # Configurações de antena
     option txantenna '3'  # Ambas antenas TX
     option rxantenna '3'  # Ambas antenas RX
@@ -456,6 +473,7 @@ config wifi-device 'radio0'
 ## Backup e Recuperação Avançados
 
 ### Script de Backup Automatizado
+
 ```bash
 #!/bin/sh
 # /usr/bin/backup-config.sh
@@ -483,6 +501,7 @@ find $BACKUP_DIR -name "*.tar.gz" -mtime +7 -delete
 ```
 
 ### Configuração de Cron para Automação
+
 ```bash
 # /etc/crontabs/root
 
@@ -502,6 +521,7 @@ find $BACKUP_DIR -name "*.tar.gz" -mtime +7 -delete
 ## Troubleshooting Avançado
 
 ### Análise de Performance WiFi
+
 ```bash
 # Teste de throughput
 iperf3 -s &  # Servidor
@@ -515,6 +535,7 @@ cat /sys/kernel/debug/ieee80211/phy0/statistics/*
 ```
 
 ### Debug de Conectividade
+
 ```bash
 # Captura de pacotes WiFi
 tcpdump -i wlan0 -w /tmp/wifi-capture.pcap
@@ -529,6 +550,7 @@ logread | grep -i "auth\|assoc"
 ## Integração com Sistemas de Gerenciamento
 
 ### API REST para Monitoramento
+
 ```bash
 # Script para expor métricas via HTTP
 #!/usr/bin/lua
@@ -538,19 +560,19 @@ local json = require "json"
 
 function get_wifi_stats()
     local stats = {}
-    
+
     -- Clientes conectados
     local clients = io.popen("iw dev wlan0 station dump | grep Station | wc -l"):read("*n")
     stats.connected_clients = clients
-    
+
     -- Qualidade do sinal
     local signal = io.popen("iwconfig wlan0 | grep 'Signal level' | awk '{print $4}' | cut -d'=' -f2"):read("*l")
     stats.signal_level = signal
-    
+
     -- Uso de CPU
     local cpu = io.popen("cat /proc/loadavg | awk '{print $1}'"):read("*n")
     stats.cpu_load = cpu
-    
+
     return json.encode(stats)
 end
 
@@ -567,18 +589,21 @@ end
 ## Referências e Documentação Adicional
 
 ### Links Úteis
+
 - [OpenWrt Advanced Configuration](https://openwrt.org/docs/guide-user/advanced/start)
 - [WiFi Performance Tuning](https://openwrt.org/docs/guide-user/network/wifi/performance)
 - [VLAN Configuration Guide](https://openwrt.org/docs/guide-user/network/vlan/switch_configuration)
 - [QoS Configuration](https://openwrt.org/docs/guide-user/network/traffic-shaping/start)
 
 ### Módulos Hi-Link Específicos
+
 - **HLK-RM65**: Configurações para máxima confiabilidade
 - **HLK-RM60**: Balanceamento performance/consumo
 - **HK-7628N**: Otimizações para alta densidade
 - **HLK-RM04**: Flexibilidade máxima de configuração
 
 ### Ferramentas de Diagnóstico
+
 ```bash
 # Instalação de ferramentas adicionais
 opkg update
