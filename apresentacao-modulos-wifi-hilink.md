@@ -1,9 +1,9 @@
-# 📡 APRESENTAÇÃO: MÓDULOS WiFi Hi-Link
+# APRESENTAÇÃO: MÓDULOS WiFi Hi-Link
 ## Análise de Performance e Seleção para Projetos
 
 ---
 
-## 🎯 **SLIDE 1: Título e Objetivo**
+## **SLIDE 1: Título e Objetivo**
 
 ### **Análise de Performance - Módulos WiFi Hi-Link**
 #### *Seleção Otimizada para Projetos de Transmissão WiFi*
@@ -18,7 +18,7 @@
 
 ---
 
-## 📊 **SLIDE 2: Visão Geral dos Módulos**
+## **SLIDE 2: Visão Geral dos Módulos**
 
 ### **9 Módulos WiFi Analisados**
 
@@ -58,7 +58,7 @@
 
 ---
 
-## ⚡ **SLIDE 4: Análise de Performance por Categoria**
+## **SLIDE 4: Análise de Performance por Categoria**
 
 ### **Gráfico de Performance Geral**
 ```
@@ -82,7 +82,7 @@ HLK-RM08S: ██████    6.5/10
 
 ---
 
-## 🎯 **SLIDE 5: Recomendações por Tipo de Projeto**
+## **SLIDE 5: Recomendações por Tipo de Projeto**
 
 ### **Projetos IoT de Baixo Custo**
 - **Recomendação:** HLK-RM08S, HLK-RM08K ou HLK-RM58S
@@ -102,7 +102,7 @@ HLK-RM08S: ██████    6.5/10
 
 ---
 
-## 📈 **SLIDE 6: Comparação de Taxas de Transmissão**
+## **SLIDE 6: Comparação de Taxas de Transmissão**
 
 ### **Módulos de Alta Taxa (300 Mbps)**
 - **HLK-RM60** - Eficiência energética
@@ -144,7 +144,7 @@ HLK-RM08S: ██████    6.5/10
 
 ---
 
-## 🛠️ **SLIDE 8: Ferramentas e Suporte de Desenvolvimento**
+## **SLIDE 8: Ferramentas e Suporte de Desenvolvimento**
 
 ### **HLK-RM04 - Ferramentas Completas**
 - Software de configuração dedicado
@@ -166,7 +166,7 @@ HLK-RM08S: ██████    6.5/10
 
 ---
 
-## 📋 **SLIDE 9: Matriz de Seleção de Produtos**
+## **SLIDE 9: Matriz de Seleção de Produtos**
 
 ### **Critérios de Seleção**
 
@@ -183,7 +183,7 @@ HLK-RM08S: ██████    6.5/10
 
 ---
 
-## 🎯 **SLIDE 10: Conclusões e Próximos Passos**
+## **SLIDE 10: Conclusões e Próximos Passos**
 
 ### **Resumo das Recomendações**
 
@@ -208,7 +208,7 @@ HLK-RM08S: ██████    6.5/10
 
 ---
 
-## 📚 **Informações Adicionais**
+## **Informações Adicionais**
 
 **Documentos de Referência:**
 - Relatório completo: `relatorios/relatorio-modulos-wifi-hilink.md`

@@ -1,8 +1,8 @@
-# 📚 ÍNDICE DO REPOSITÓRIO Hi-Link
+# ÍNDICE DO REPOSITÓRIO Hi-Link
 
-## 🗂️ Estrutura de Navegação Rápida
+## Estrutura de Navegação Rápida
 
-### 📡 **Módulos WiFi** (`modulos-wifi/`)
+### **Módulos WiFi** (`modulos-wifi/`)
 - **HLK-RM04/** - Módulo Serial para WiFi (Score: 8.5/10)
 - **HLK-RM60/** - Módulo WiFi Avançado (Score: 9.0/10)
 - **HLK-RM65/** - Módulo WiFi de Alta Performance (Score: 9.5/10)
@@ -13,28 +13,28 @@
 - **HLK-GD01/** - Módulo WiFi Especializado (Score: 8.0/10)
 - **HK-7628N/** - Módulo WiFi Avançado (Score: 9.0/10)
 
-### ⚡ **Módulos de Fonte** (`modulos-fonte/`)
+### **Módulos de Fonte** (`modulos-fonte/`)
 - **DC-DC/** - Conversores de tensão isolados
 - **AC-DC/** - Conversores de rede para tensão contínua
 - **especializados/** - Módulos para aplicações específicas
 
-### 🛠️ **Ferramentas** (`ferramentas/`)
+### **Ferramentas** (`ferramentas/`)
 - Software de configuração
 - Ferramentas de teste e comunicação
 - Firmware e imagens de sistema
 
-### 📖 **Documentação** (`documentacao/`)
+### **Documentação** (`documentacao/`)
 - Catálogos de produtos
 - Manuais de usuário
 - DataSheets técnicos
 
-### 📊 **Relatórios** (`relatorios/`)
+### **Relatórios** (`relatorios/`)
 - **relatorio-modulos-wifi-hilink.md** - Análise completa de performance
 - **apresentacao-modulos-wifi-hilink.md** - Apresentação de 10 slides
 
 ---
 
-## 🎯 **Acesso Rápido por Necessidade**
+## **Acesso Rápido por Necessidade**
 
 ### **Preciso de um módulo WiFi para:**
 - **IoT básico:** HLK-RM08S, HLK-RM08K ou HLK-RM58S
@@ -58,7 +58,7 @@
 
 ---
 
-## 📋 **Arquivos Principais**
+## **Arquivos Principais**
 
 | Arquivo | Descrição | Localização |
 |---------|-----------|-------------|
@@ -69,7 +69,7 @@
 
 ---
 
-## 🔍 **Como Usar Este Índice**
+## **Como Usar Este Índice**
 
 1. **Identifique sua necessidade** na seção "Acesso Rápido por Necessidade"
 2. **Navegue para a pasta** correspondente na estrutura
@@ -79,7 +79,7 @@
 
 ---
 
-## 📞 **Suporte e Contato**
+## **Suporte e Contato**
 
 - **Documentação técnica:** Disponível em todas as pastas
 - **Ferramentas:** Incluídas com os módulos

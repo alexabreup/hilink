@@ -213,6 +213,18 @@ Este projeto está sob a licença MIT. Veja o arquivo [LICENSE](LICENSE) para ma
 
 ---
 
+## **Créditos**
+
+### **Desenvolvimento e Análise**
+- **Alexandre de Abreu** - alexandre.abreu@eletromidia.com.br
+  - Criador do repositório e análise técnica dos módulos Hi-Link
+
+### **Documentação OpenWRT**
+- **Henrique Rosa** - henrique.rosa@eletromidia.com.br
+  - Especialista em OpenWRT e configurações avançadas
+
+---
+
 _Repositório criado para análise técnica e organização de documentação Hi-Link_
 
 **Última atualização:** $(date)
